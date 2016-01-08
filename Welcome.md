@@ -8,10 +8,8 @@ It is a plug-in for QGIS which functions as a decision supporting tool for urban
 
 Developed by:
 
-Jorge Gil 
-Simon Griffioen
-MJ Veenendaal
-Martijn Vermeer
+Jorge Gil / Simon Griffioen / MJ Veenendaal / Martijn Vermeer
 
 For the course GEO1005 - Spatial Decision Support for Planning and Crisis Management 
 of the master track Geomatics @ TU Delft
+
