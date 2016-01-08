@@ -10,6 +10,6 @@ Developed by:
 
 Jorge Gil / Simon Griffioen / MJ Veenendaal / Martijn Vermeer
 
-For the course GEO1005 - Spatial Decision Support for Planning and Crisis Management 
-of the master track Geomatics @ TU Delft
+For the course [GEO1005 - Spatial Decision Support for Planning and Crisis Management ](https://github.com/jorgegil/GEO1005)
+of the master track [Geomatics @ TU Delft](http://www.geomatics.tudelft.nl)
 
